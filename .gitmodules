@@ -1,0 +1,20 @@
+[submodule "f1tenth_ws_src/f1tenth_system"]
+	path = f1tenth_ws_src/f1tenth_system
+	url = https://github.com/cedrichld/f1tenth_system_team5
+	branch = humble-devel
+[submodule "f1tenth_ws_src/mppi"]
+	path = f1tenth_ws_src/mppi
+	url = https://github.com/cedrichld/cbf_mppi_f1tenth.git
+	branch = main
+[submodule "f1tenth_ws_src/particle_filter"]
+	path = f1tenth_ws_src/particle_filter
+	url = https://github.com/f1tenth/particle_filter.git
+	branch = humble-devel
+[submodule "f1tenth_ws_src/raceline_UI_f1tenth"]
+	path = f1tenth_ws_src/raceline_UI_f1tenth
+	url = https://github.com/cedrichld/raceline_UI_f1tenth.git
+	branch = main
+[submodule "f1tenth_ws_src/range_libc"]
+	path = f1tenth_ws_src/range_libc
+	url = https://github.com/f1tenth/range_libc.git
+	branch = humble-devel
